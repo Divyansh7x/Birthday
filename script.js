@@ -20,17 +20,17 @@ document.addEventListener("click", function (event) {
                 <div class="photo-collage">
 
                     <div class="photo-item photo-main">
-                        <img src="images/panda1.jpg" alt="Sristi">
+                        <img src="panda1.jpg" alt="Sristi">
                         <span>My Panda 🐼</span>
                     </div>
 
                     <div class="photo-item photo-second">
-                        <img src="images/panda2.jpg" alt="Sristi">
+                        <img src="panda2.jpg" alt="Sristi">
                         <span>Pretty Smile 🌷</span>
                     </div>
 
                     <div class="photo-item photo-third">
-                        <img src="images/panda3.jpg" alt="Sristi">
+                        <img src="panda3.jpg" alt="Sristi">
                         <span>My Sunshine ☀️</span>
                     </div>
 
@@ -54,7 +54,7 @@ document.addEventListener("click", function (event) {
         <p>A little song for you</p>
 
         <audio controls>
-            <source src="music/tu-chahiye.mp3" type="audio/mpeg">
+            <source src="tu-chahiye.mp3" type="audio/mpeg">
            
         </audio>
     </div>
