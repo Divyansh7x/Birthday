@@ -1,0 +1,821 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff0f3, #f8e8e9, #eadcf8, #fff5e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #553b4a;
+    overflow: hidden;
+}
+
+/* WELCOME PAGE */
+
+.welcome-screen {
+    padding: 30px;
+    animation: appear 1.5s ease;
+}
+
+.sparkle {
+    font-size: 55px;
+    color: #c58ba5;
+    margin-bottom: 25px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.small-heading {
+    letter-spacing: 5px;
+    font-size: 11px;
+    color: #a77b91;
+    margin-bottom: 25px;
+}
+
+.welcome-screen h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    line-height: 1.3;
+    font-weight: normal;
+}
+
+.welcome-screen h1 span {
+    color: #c07899;
+    font-style: italic;
+}
+
+.subtitle {
+    margin-top: 22px;
+    font-size: 16px;
+    color: #856b7b;
+}
+
+button {
+    margin-top: 35px;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 50px;
+    background: #c47d9b;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 8px 25px #c47d9b55;
+}
+
+button:hover {
+    transform: translateY(-5px);
+    background: #a85f80;
+}
+
+.bottom-text {
+    margin-top: 55px;
+    font-size: 13px;
+    color: #a77b91;
+}
+
+/* THREE PHOTO SURPRISE PAGE */
+
+.single-photo-page {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    padding: 45px 20px 35px;
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    background: linear-gradient(135deg, #fff0f5, #eee6ff, #ffe6ef);
+    color: #573c57;
+
+    animation: appear 1.2s ease;
+}
+
+.single-photo-page .small-heading {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #b36b91;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.single-photo-page h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: normal;
+    margin: 8px 0 12px;
+}
+
+.photo-intro {
+    color: #92758e;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* PHOTO COLLAGE */
+
+.photo-collage {
+    width: min(750px, 90vw);
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    grid-template-rows: 190px 190px;
+    gap: 16px;
+    margin: 0 auto 20px;
+}
+
+.photo-item {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    padding: 8px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(125, 74, 120, 0.18);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 11px;
+}
+
+.photo-main {
+    grid-row: 1 / 3;
+    transform: rotate(-2deg);
+}
+
+.photo-second {
+    transform: rotate(2deg);
+}
+
+.photo-third {
+    transform: rotate(-1deg);
+}
+
+.photo-item span {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #754d70;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* MESSAGE */
+
+.single-photo-page h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    margin-top: 30px;
+    color: #bd759b;
+}
+
+.photo-message {
+    max-width: 420px;
+    line-height: 1.8;
+    color: #84677f;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+/* FLOATING STICKERS */
+
+.sticker {
+    position: absolute;
+    z-index: 2;
+    font-size: 32px;
+    pointer-events: none;
+    animation: float 3s ease-in-out infinite;
+}
+
+.sticker-one {
+    top: 12%;
+    left: 7%;
+}
+
+.sticker-two {
+    top: 23%;
+    right: 8%;
+    animation-delay: 0.5s;
+}
+
+.sticker-three {
+    top: 53%;
+    left: 5%;
+    animation-delay: 1s;
+}
+
+.sticker-four {
+    top: 68%;
+    right: 7%;
+    animation-delay: 1.5s;
+}
+
+.sticker-five {
+    top: 85%;
+    left: 12%;
+    animation-delay: 0.8s;
+}
+
+/* MUSIC BUTTON */
+
+.music-section {
+    margin-top: 25px;
+}
+
+.music-section p {
+    margin-bottom: 14px;
+    color: #92758e;
+}
+
+.music-button {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #d98bb5, #a98bd7);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 7px 20px rgba(169, 139, 215, 0.3);
+    transition: 0.3s;
+}
+
+.music-button:hover {
+    transform: translateY(-4px);
+}
+
+.bottom-note {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #aa83a0;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .single-photo-page {
+        padding: 40px 15px 30px;
+    }
+
+    .photo-collage {
+        width: 90%;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 150px;
+        gap: 10px;
+    }
+
+    .photo-main {
+        grid-column: 1 / 3;
+        grid-row: auto;
+    }
+
+    .photo-second,
+    .photo-third {
+        min-height: 140px;
+    }
+
+    .sticker {
+        font-size: 23px;
+    }
+}
+
+/* PAGE 3: BIRTHDAY LETTER REVEAL */
+
+.birthday-reveal-page {
+    position: fixed;
+    inset: 0;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: 45px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #fce4ec, #eee5ff, #fff0f5);
+    animation: revealPageIn 1s ease;
+}
+
+@keyframes revealPageIn {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.birthday-reveal-page h1 {
+    color: #75466f;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.reveal-subtitle {
+    color: #86647f;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.reveal-sticker {
+    position: absolute;
+    font-size: 30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.reveal-a {
+    top: 15%;
+    left: 9%;
+}
+
+.reveal-b {
+    top: 22%;
+    right: 10%;
+    animation-delay: 0.5s;
+}
+
+.reveal-c {
+    bottom: 15%;
+    left: 12%;
+    animation-delay: 1s;
+}
+
+.reveal-d {
+    bottom: 20%;
+    right: 10%;
+    animation-delay: 1.5s;
+}
+
+/* ENVELOPE */
+
+.birthday-envelope {
+    position: relative;
+    width: 230px;
+    height: 155px;
+    margin: 30px 0 35px;
+    perspective: 800px;
+    animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+@keyframes envelopeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d99bc5;
+    border-radius: 8px;
+}
+
+.envelope-letter {
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    bottom: 10px;
+    height: 120px;
+    background: #fffafc;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a65b91;
+    font-family: Georgia, serif;
+    transition: transform 0.8s ease;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 90px solid #c77fb2;
+    transform-origin: top;
+    transition: transform 0.7s ease;
+    z-index: 4;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #e8acd0;
+    clip-path: polygon(0 0, 50% 60%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 8px;
+    z-index: 3;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 28px;
+    z-index: 5;
+    transition: opacity 0.3s ease;
+}
+
+.envelope-opened .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope-opened .envelope-letter {
+    transform: translateY(-65px);
+}
+
+/* OPEN LETTER BUTTON */
+
+.open-letter-button {
+    background: linear-gradient(135deg, #bd78ae, #9274c9);
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(130, 85, 145, 0.2);
+    transition: 0.3s;
+}
+
+.open-letter-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(130, 85, 145, 0.3);
+}
+
+.open-letter-button:disabled {
+    opacity: 0.8;
+    cursor: default;
+}
+
+/* BIRTHDAY LETTER */
+
+.birthday-letter {
+    width: min(100%, 520px);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(25px);
+    margin-top: 0;
+    padding: 0 25px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #f1d6e9;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(125, 80, 130, 0.12);
+    transition: all 0.9s ease;
+}
+
+.birthday-letter.letter-visible {
+    max-height: 650px;
+    opacity: 1;
+    transform: translateY(0);
+    margin-top: 30px;
+    padding: 30px 25px;
+}
+
+.letter-label {
+    color: #b77ba9;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.birthday-letter h2 {
+    color: #9b5b91;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.birthday-letter p {
+    color: #665566;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 13px 0;
+}
+
+.birthday-letter h3 {
+    color: #a45b91;
+    font-size: 17px;
+    margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+    .birthday-reveal-page {
+        padding: 35px 15px;
+    }
+
+    .birthday-reveal-page h1 {
+        font-size: 27px;
+    }
+
+    .reveal-subtitle {
+        font-size: 14px;
+    }
+
+    .birthday-envelope {
+        transform: scale(0.9);
+    }
+
+    .birthday-letter.letter-visible {
+        padding: 25px 18px;
+    }
+
+    .reveal-sticker {
+        font-size: 23px;
+    }
+}
+
+/* COUNTDOWN PAGE */
+
+.countdown-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #fce7f3, #eee5ff, #fff0f5);
+    font-family: Georgia, serif;
+}
+
+.calendar-card {
+    width: min(100%, 390px);
+    padding: 25px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 12px 35px rgba(140, 91, 139, 0.12);
+    text-align: center;
+    z-index: 1;
+    animation: calendarAppear 1s ease;
+}
+
+.calendar-label {
+    color: #b477a5;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.calendar-card h1 {
+    color: #805777;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.calendar-card h1 span {
+    color: #c47ba9;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px 4px;
+    align-items: center;
+}
+
+.calendar-grid span {
+    min-width: 0;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #876b83;
+    font-size: 13px;
+    border-radius: 50%;
+}
+
+.calendar-grid span:nth-child(-n+7) {
+    color: #b77ba6;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.calendar-grid .empty-day {
+    visibility: hidden;
+}
+
+.calendar-grid .special-day {
+    background: #d66aab;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 0 5px #f7d9eb;
+    animation: dateGlow 2s infinite;
+}
+
+.calendar-note {
+    color: #ad83a4;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.countdown-content {
+    text-align: center;
+    width: min(100%, 550px);
+    z-index: 1;
+    animation: calendarAppear 1.2s ease;
+}
+
+.coming-soon {
+    color: #b477a5;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.countdown-content h2 {
+    color: #805777;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.countdown-subtitle {
+    color: #92758d;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 0 auto;
+    max-width: 430px;
+}
+
+.timer-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 15px 5px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(140, 91, 139, 0.08);
+}
+
+.timer-box span {
+    display: block;
+    color: #b65f9c;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.timer-box small {
+    color: #a1849c;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.birthday-date {
+    color: #a96b9a;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+#beginSurprise {
+    background: linear-gradient(135deg, #c875aa, #9476c8);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 27px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(150, 92, 157, 0.2);
+    transition: 0.3s;
+}
+
+#beginSurprise:hover {
+    transform: translateY(-3px);
+}
+
+.countdown-decor {
+    position: absolute;
+    color: #c77eae;
+    font-size: 30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.decor-one {
+    top: 8%;
+    left: 9%;
+}
+
+.decor-two {
+    top: 22%;
+    right: 8%;
+}
+
+.decor-three {
+    bottom: 15%;
+    left: 8%;
+}
+
+.decor-four {
+    bottom: 10%;
+    right: 9%;
+}
+
+@keyframes dateGlow {
+    50% {
+        box-shadow: 0 0 0 8px rgba(214, 106, 171, 0.12);
+    }
+}
+
+@keyframes calendarAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 400px) {
+    .calendar-card {
+        padding: 20px 14px;
+    }
+
+    .calendar-grid {
+        gap: 6px 2px;
+    }
+
+    .timer {
+        gap: 6px;
+    }
+
+    .timer-box span {
+        font-size: 22px;
+    }
+
+    .countdown-content h2 {
+        font-size: 23px;
+    }
+}
+
+.song-player {
+    width: min(100%, 340px);
+    aspect-ratio: 16 / 9;
+    margin: 15px auto;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(120, 70, 120, 0.18);
+}
+
+.song-player iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
